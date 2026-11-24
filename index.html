@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inscríbete en nuestra escuela de fútbol y lleva tu pasión al siguiente nivel.">
+  <title>Cantera FC | Escuela de fútbol</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="logo" href="#inicio" aria-label="Cantera FC, inicio"><span class="logo-icon">⚽</span> CANTERA<span>FC</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#entrenamientos">Entrenamientos</a>
+      <a class="nav-cta" href="#inscripcion">Inscríbete</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <p class="etiqueta">PASIÓN · DISCIPLINA · EQUIPO</p>
+        <h1>Tu próximo gol<br><span>comienza aquí.</span></h1>
+        <p class="hero-texto">Entrena, aprende y crece dentro y fuera de la cancha. Tu historia en el fútbol empieza con una oportunidad.</p>
+        <a class="boton boton-principal" href="#inscripcion">Quiero inscribirme <span aria-hidden="true">→</span></a>
+        <div class="hero-dato"><span class="dato-punto"></span> Formación deportiva para nuevos talentos</div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Ilustración de un balón de fútbol en una cancha">
+        <div class="anillo anillo-uno"></div><div class="anillo anillo-dos"></div>
+        <div class="balon">⚽</div>
+        <div class="mini-tarjeta"><strong>JUEGA</strong><span>con el corazón.</span></div>
+      </div>
+      <div class="hero-franja">ENTRENA CON PROPÓSITO <span>✦</span> JUEGA EN EQUIPO <span>✦</span> SUPERA TUS LÍMITES</div>
+    </section>
+
+    <section class="seccion nosotros" id="nosotros">
+      <div class="seccion-titulo"><p class="etiqueta verde">SOMOS CANTERA FC</p><h2>Más que fútbol.<br><span>Formamos personas.</span></h2></div>
+      <p class="nosotros-texto">Creemos que el fútbol enseña valores para toda la vida. Queremos ayudarte a desarrollar tus habilidades, fortalecer la confianza y disfrutar cada entrenamiento junto a tu equipo.</p>
+      <div class="valores">
+        <article class="valor"><span class="valor-icono">↗</span><h3>Desarrollo</h3><p>Mejora tu técnica, condición física y comprensión del juego.</p></article>
+        <article class="valor"><span class="valor-icono">◎</span><h3>Trabajo en equipo</h3><p>Aprende a comunicarte, colaborar y crecer con tus compañeros.</p></article>
+        <article class="valor"><span class="valor-icono">★</span><h3>Disciplina</h3><p>Construye hábitos, compromiso y confianza en cada sesión.</p></article>
+      </div>
+    </section>
+
+    <section class="entrenamientos" id="entrenamientos">
+      <div><p class="etiqueta">PREPARA TU MEJOR VERSIÓN</p><h2>La cancha te espera.</h2><p>Cuéntanos sobre ti en el formulario de inscripción. Nuestro equipo podrá revisar tus datos y orientarte sobre los siguientes pasos.</p></div>
+      <a class="boton boton-claro" href="#inscripcion">Dar el primer paso <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="formulario-seccion" id="inscripcion">
+      <div class="formulario-cabecera"><p class="etiqueta verde">NUEVOS JUGADORES</p><h2>Formulario de inscripción</h2><p>Completa tus datos para expresar tu interés en formar parte de Cantera FC.</p></div>
+      <form id="formularioInscripcion" novalidate>
+        <div class="form-grid">
+          <div class="campo"><label for="nombre">Nombre *</label><input type="text" id="nombre" name="nombre" minlength="3" maxlength="30" autocomplete="given-name" required placeholder="Tu nombre"><small class="mensaje-error" id="errorNombre"></small></div>
+          <div class="campo"><label for="apellido">Apellido *</label><input type="text" id="apellido" name="apellido" minlength="3" maxlength="30" autocomplete="family-name" required placeholder="Tu apellido"><small class="mensaje-error" id="errorApellido"></small></div>
+          <div class="campo"><label for="fechaNacimiento">Fecha de nacimiento *</label><input type="date" id="fechaNacimiento" name="fechaNacimiento" required><small class="mensaje-error" id="errorFechaNacimiento"></small></div>
+          <div class="campo"><label for="telefono">Teléfono *</label><input type="tel" id="telefono" name="telefono" minlength="7" maxlength="10" autocomplete="tel" required placeholder="Ej. 3001234567"><small class="mensaje-error" id="errorTelefono"></small></div>
+          <div class="campo campo-completo"><label for="email">Correo electrónico *</label><input type="email" id="email" name="email" maxlength="100" autocomplete="email" required placeholder="tucorreo@ejemplo.com"><small class="mensaje-error" id="errorEmail"></small></div>
+          <div class="campo"><label for="posicion">Posición preferida *</label><select id="posicion" name="posicion" required><option value="">Selecciona una posición</option><option>Portero/a</option><option>Defensa</option><option>Centrocampista</option><option>Delantero/a</option><option>Estoy aprendiendo</option></select><small class="mensaje-error" id="errorPosicion"></small></div>
+          <div class="campo"><label for="experiencia">Experiencia futbolística *</label><select id="experiencia" name="experiencia" required><option value="">Selecciona una opción</option><option>Principiante</option><option>Amateur</option><option>Club o escuela deportiva</option></select><small class="mensaje-error" id="errorExperiencia"></small></div>
+          <div class="campo campo-completo"><label for="mensaje">Cuéntanos algo más <span>(opcional)</span></label><textarea id="mensaje" name="mensaje" maxlength="500" placeholder="Tu experiencia, tus objetivos o alguna pregunta..."></textarea></div>
+        </div>
+        <label class="aceptacion"><input type="checkbox" id="aceptaDatos" required><span>Autorizo el uso de los datos que proporciono para gestionar mi solicitud de inscripción. *</span></label>
+        <small class="mensaje-error" id="errorAceptaDatos"></small>
+        <button class="boton boton-principal boton-enviar" type="submit">Enviar inscripción <span aria-hidden="true">→</span></button>
+        <p id="mensajeExito" role="status" aria-live="polite"></p>
+        <p class="nota-formulario">* Campos obligatorios. Este formulario valida la información en esta página, pero no envía ni guarda datos en un servidor.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="logo logo-footer" href="#inicio">⚽ CANTERA<span>FC</span></a><p>La pasión nos une. El equipo nos hace crecer.</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
